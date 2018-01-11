@@ -1,6 +1,6 @@
 Welcome to the Natural-Language-Processing wiki!
 
-**Current projects: **
+**Current projects:**
 
 1) SMS Spam Detection 
 
